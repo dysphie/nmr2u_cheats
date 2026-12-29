@@ -1,21 +1,21 @@
 # [NMRiH2: Unchained] Cheats
 
-A No More Room in Hell 2 mod that adds the usual cheats.
+A No More Room in Hell 2 mod that adds cheats like noclip, god mode and infinite ammo.
 
 
 ## Installing
 
 1. Get [Unchained](https://github.com/dysphie/nmrih2_unchained) if you don't have it
-2. Download `cheats.zip` from the [latest release](https://github.com/dysphie/nmr2u_cheats/releases/latest). Don't unpack it
+2. Download `cheats.zip` from the [latest release](https://github.com/dysphie/nmr2u_cheats/releases/latest) and leave it zipped
 3. In the game, go to **MODS > ADD MOD**, pick `cheats.zip`, press **INSTALL**
 4. Tick **Cheats**
 
-Updating is the same thing with a newer zip, and your settings stay. To get rid of it, select it in **MODS** and press **REMOVE**.
+To update, do the same with the newer zip. Your settings stay. To remove it, select it in **MODS** and press **REMOVE**.
 
 
 ## Playing
 
-Open the console with the key left of 1 and type one of these. Or use chat, with a `!` in front.
+Open the console with the key left of 1 and type one of these, or type it in chat with a `!` in front.
 
 - `noclip`: fly through walls
 - `god`: no damage
@@ -37,9 +37,9 @@ Open the console with the key left of 1 and type one of these. Or use chat, with
 
 Part of the player's name is enough. On a server, admins get `bring` and `goto` too.
 
-`bind n noclip` puts it on a key.
+To put one on a key, use `bind`, like `bind n noclip`.
 
 
 ## License
 
-Do whatever you want as long as you don't make money from it. Long version in [LICENSE](LICENSE).
+Do whatever you want with it as long as you don't make money from it. The long version is in [LICENSE](LICENSE).
