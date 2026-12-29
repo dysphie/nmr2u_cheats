@@ -1,4 +1,4 @@
--- The cheats themselves are part of Unchained and only work in games you host. This adds them to the console, and to chat as !name.
+-- the cheats themselves live in unchained. this adds them to the console, and to chat as !name
 local cheats = {
     noclip = "Fly through walls",
     god = "Take no damage",

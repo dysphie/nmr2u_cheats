@@ -1,6 +1,6 @@
--- bring and goto. These move players, so they run on the host.
+-- these move players, so they run on the host
 
--- A free spot next to somebody: no wall in between, and a floor below. The first try is where they look.
+-- no wall in between, and a floor below. the first try is where they look
 local function Beside(p, who)
     local at, look = p:GetOrigin(), p:GetForward()
     local yaw = math.atan2(look.y, look.x)
